@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chmtomd"
+version = "0.1.0"
+description = "Convert Microsoft HTML Help CHM archives to Markdown while preserving structure and assets."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "chmtomd contributors" }]
+dependencies = [
+  "beautifulsoup4>=4.12",
+  "charset-normalizer>=3.3",
+  "markdownify>=0.13",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8",
+]
+
+[project.scripts]
+chmtomd = "chmtomd.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

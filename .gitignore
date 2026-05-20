@@ -1,0 +1,15 @@
+.venv/
+.DS_Store
+__pycache__/
+.pytest_cache/
+*.py[cod]
+dist/
+build/
+*.egg-info/
+mt4-profile/
+mt5-profile/
+output/
+source/
+test-profiles/
+test-profiles-md/
+# Typical generated conversion output.
